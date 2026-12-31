@@ -234,6 +234,6 @@ document.addEventListener('keydown', (e) => {
 // CONSOLE
 // ============================================
 console.log('%c🎓 University Website', 'font-size: 24px; font-weight: bold; color: #6366f1;');
-console.log('%c💡 Dark mode va Light mode mavjud!', 'font-size: 14px; color: #94a3b8;');
-console.log('%c📚 Kurslar bilan tanishib chiqing!', 'font-size: 14px; color: #94a3b8;');
+console.log('%c💡 Dark and light themes are available!', 'font-size: 14px; color: #94a3b8;');
+console.log('%c📚 Take a look at our courses!', 'font-size: 14px; color: #94a3b8;');
 console.log('%c🔗 https://github.com/Iqbolshoh/html-university-website', 'font-size: 14px; color: #6366f1;');
